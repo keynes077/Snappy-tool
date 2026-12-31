@@ -1,14 +1,14 @@
 <p align="center"><img src="docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume"></p>
-<h1 align="center">Snappy</h1>
+<h1 align="center">Smooth</h1>
 <p align="center">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
 
 ![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)
 
-Snappy takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program
+Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program
 written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.
 
 > **State: 0.5, early.** It runs, and it is careful with your taskbar, but it is young, so expect
-> rough edges. `snappy --try` starts it next to the normal taskbar and changes nothing.
+> rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing.
 
 ## What it does
 
@@ -19,7 +19,7 @@ screen, at the bottom or at the top, and always in the middle, whatever is on it
 while a window reaches it: touch the edge of the screen and it comes out from under the pointer, spreading to both
 sides.
 
-Hover over a player on the bar to play, pause or skip tracks from its window preview. Snappy shows the controls the
+Hover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the
 player offers to Windows when it can match the app to a single media session. Turn off *Settings → Home panel → Music*
 to hide these controls.
 
@@ -93,31 +93,31 @@ Drag the group to move it. When space runs out, select the count to see the rest
 Replacing a part of the system is only acceptable if it can never leave you without one.
 
 - What the taskbar was like is written down **before** it is hidden.
-- A second, tiny process waits for the first. When Snappy quits, crashes or is killed, even together with its process tree, that one
-  puts the taskbar back. After a crash it also starts Snappy again, unless it had been running for less than a minute.
+- A second, tiny process waits for the first. When Smooth quits, crashes or is killed, even together with its process tree, that one
+  puts the taskbar back. After a crash it also starts Smooth again, unless it had been running for less than a minute.
 - No system file is touched, nothing is injected into other programs, no administrator rights are needed.
-- If all else fails: `snappy --restore`.
+- If all else fails: `smooth --restore`.
 
 ## Getting it
 
-Download `snappy.exe` from the [latest release](https://github.com/fursonek/smooth/releases/latest). It is one file:
+Download `smooth.exe` from the [latest release](https://github.com/fursonek/smooth/releases/latest). It is one file:
 
 ```
-snappy.exe --try        beside the Windows taskbar, no keys taken
-snappy.exe              the real thing
-snappy.exe --install    copies it to your programs, with a shortcut
+smooth.exe --try        beside the Windows taskbar, no keys taken
+smooth.exe              the real thing
+smooth.exe --install    copies it to your programs, with a shortcut
 ```
 
 The file is not signed, so Windows may warn about it the first time. To build it yourself, get [Rust](https://rustup.rs) and the
 Visual Studio C++ build tools, and run `cargo build --release`; the program is then in `target\release`.
 
 `--quit` ends it, and `--uninstall` (or *Installed apps* in Windows) removes it. Settings, to-dos and the rest live in
-`%LOCALAPPDATA%\Snappy`; `config.toml` can be edited by hand.
+`%LOCALAPPDATA%\Smooth`; `config.toml` can be edited by hand.
 
 Needs Windows 11 on x64. So far it has run on one build of Windows, 26300.
 
 **Updates** come from inside. When there is a new version, the pill says so; a click shows what is new, and *Update now* brings
-it. Snappy is back within a second or two, with a running timer still running. If the new version does not start, the old one takes its place
+it. Smooth is back within a second or two, with a running timer still running. If the new version does not start, the old one takes its place
 again. Nothing is installed without that click, and *Settings → About* has a switch to stop looking.
 
 ## What it costs
@@ -139,7 +139,7 @@ time at rest comes from reading the load for the islands every two seconds, and 
 ## Privacy
 
 There is no telemetry and no account. One thing is on from the start, and can be switched off under *Settings → About*: a few times a
-day Snappy asks GitHub whether there is a new version. GitHub sees what it sees of every visitor, an address and the name of the program. Everything
+day Smooth asks GitHub whether there is a new version. GitHub sees what it sees of every visitor, an address and the name of the program. Everything
 else talks to the network only once you switch it on:
 
 | | |
@@ -152,7 +152,7 @@ else talks to the network only once you switch it on:
 
 Login codes are found by looking at notifications on your computer, and stay there. The clipboard list, pictures included, is
 a folder on your computer and nothing else. It can be switched off, and leaves out what password managers mark as private. AI plan limits come from files T3 Code and Codex keep on your computer and from the
-status line of Claude Code, which you can connect in the settings; Snappy never signs in anywhere for them. The pictures of
+status line of Claude Code, which you can connect in the settings; Smooth never signs in anywhere for them. The pictures of
 people in notifications come from the list of notifications Windows keeps.
 
 ## Limits from anywhere
@@ -199,4 +199,4 @@ The film and the banner above are code too: see [`film`](film).
 The program is free software under the [GNU GPL, version 3](LICENSE). `motion`, `shapes` and `compose` can be used in anything, under
 MIT or Apache 2.0. Weather data by [Open-Meteo](https://open-meteo.com), CC BY 4.0.
 
-Snappy is an independent project, not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft.
+Smooth is an independent project, not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft.
