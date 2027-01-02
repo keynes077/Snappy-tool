@@ -108,12 +108,12 @@ Replacing a part of the system is only acceptable if it can never leave you with
 
 ## Getting it
 
-Download `smooth.exe` from the [latest release](https://github.com/fursonek/smooth/releases/latest). It is one file:
+Download `snappy.exe` from the [latest release](https://github.com/keynes077/Snappy-tool/releases/latest). It is one file:
 
 ```
-smooth.exe --try        beside the Windows taskbar, no keys taken
-smooth.exe              the real thing
-smooth.exe --install    copies it to your programs, with a shortcut
+snappy.exe --try        beside the Windows taskbar, no keys taken
+snappy.exe              the real thing
+snappy.exe --install    copies it to your programs, with a shortcut
 ```
 
 The file is not signed, so Windows may warn about it the first time. To build it yourself, get [Rust](https://rustup.rs) and the
