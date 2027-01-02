@@ -5,7 +5,8 @@ those who use Smooth: what they will notice, in plain words.
 
 ## Unreleased
 
-- A startup animation at sign-in; settings for it, and `--intro` to see it.
+- A light welcome animation at sign-in, with a soft sound and real system status; settings for both, and `--intro` to see it.
+- "Play Welcome Animation" and "Restore Windows Taskbar" in the Smooth icon's menu.
 - Startup delay, start minimized, and waiting for the desktop before starting with Windows.
 - The guard adds a notification-area icon (open settings, restart, exit) and Ctrl+Alt+Shift+R as an emergency way out.
 - Ctrl+Esc opens the Start menu of Smooth, like the Windows key.

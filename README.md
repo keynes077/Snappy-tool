@@ -1,3 +1,11 @@
+# Snappy
+
+Remade by Keynes. Inspired by and built on [Smooth](https://github.com/fursonek/smooth) by the Smooth contributors, under the GPL-3.0 licence. Changed in January 2027.
+
+The text below is from the original project.
+
+---
+
 <p align="center"><img src="docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume"></p>
 <h1 align="center">Smooth</h1>
 <p align="center">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
